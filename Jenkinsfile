@@ -14,6 +14,10 @@ pipeline {
 
     environment {
         TF_IN_AUTOMATION = 'true'
+        TF_CLI_ARGS_init = '-no-color'
+        TF_CLI_ARGS_plan = '-no-color'
+        TF_CLI_ARGS_apply = '-no-color'
+        TF_CLI_ARGS_output = '-no-color'
     }
 
     stages {
